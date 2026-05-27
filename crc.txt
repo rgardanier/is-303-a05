@@ -1,0 +1,32 @@
+class: Song
+Responsibilites          | Collaborators 
+-------------------------|---------
+knows title              |
+knows length of song     | 
+knows artist.            | 
+can display as string    | 
+knows if favorited or not| 
+can toggle favorited.    | 
+
+
+class: Playlist
+Responsibilites                 | Collaborators
+--------------------------------|---------
+Knows name of playlist          | 
+knows duration of the playlist  | song
+can add a song.                 | song
+find the longest song.          | song
+find songs from specific artists| song
+
+
+
+
+
+
+class: Artist
+Responsibilities.               | Collaborators
+--------------------------------|-----------
+name of artist.                 |
+home city                       |
+age                             |
+can check if in specifi genre.  | 
